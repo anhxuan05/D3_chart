@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi"> <!-- Khai báo đây là file HTML, ngôn ngữ là tiếng Việt -->
+<head>
+	<meta charset="UTF-8"> <!-- Đảm bảo hiển thị được tiếng Việt -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive trên mobile -->
+	<title>Data Visualization</title> <!-- Tiêu đề trang, hiển thị ở tab trình duyệt -->
+
+	<!-- Liên kết tới file CSS bên ngoài -->
+	<link rel="stylesheet" href="styles.css">
+
+	<!-- Import thư viện D3.js (phiên bản 7 mới nhất) -->
+	<script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+	<!-- Tiêu đề lớn của trang -->
+	<h1>Data Visualization with D3.js</h1>
+
+	<!-- Các nút bấm để chọn hiển thị biểu đồ (Q1 → Q12) -->
+	<div id="buttons" style="text-align:center; margin-bottom:24px">
+		<button class="btn" onclick="q1()">Q1</button>
+		<button class="btn" onclick="q2()">Q2</button>
+		<button class="btn" onclick="q3()">Q3</button>
+		<button class="btn" onclick="q4()">Q4</button>
+		<button class="btn" onclick="q5()">Q5</button>
+		<button class="btn" onclick="q6()">Q6</button>
+		<button class="btn" onclick="q7()">Q7</button>
+		<button class="btn" onclick="q8()">Q8</button>
+		<button class="btn" onclick="q9()">Q9</button>
+		<button class="btn" onclick="q10()">Q10</button>
+		<button class="btn" onclick="q11()">Q11</button>
+		<button class="btn" onclick="q12()">Q12</button>
+	</div>
+
+	<!-- Nơi hiện tiêu đề phụ khi chọn chart -->
+	<div id="title" style="margin-top:24px; font-size:1.1em; color:#2c3e50"></div>
+
+	<!-- Nơi vẽ biểu đồ (D3.js sẽ render vào đây) -->
+	<div id="chart"></div>
+
+	<!-- Liên kết tới file JavaScript chính (tự viết) -->
+	<script src="scripts.js"></script>
+
+	<!-- Chân trang -->
+	<footer>
+		<p>© 2025 - D3.js Visualization</p>
+	</footer>
+</body>
+</html>
